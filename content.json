@@ -1,0 +1,908 @@
+{
+  "studentProfile": {
+    "username": "StudyComet",
+    "gradeLevel": "Grade 7",
+    "currentStudyStreak": 6,
+    "dailyStudyGoalMinutes": 90
+  },
+  "subjects": [
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "emoji": "📐",
+      "themeColor": "#6366F1",
+      "currentGrade": 87,
+      "targetGrade": 95,
+      "description": "Explore numbers, algebra, geometry and data through logical problem-solving."
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "emoji": "🔬",
+      "themeColor": "#10B981",
+      "currentGrade": 89,
+      "targetGrade": 96,
+      "description": "Investigate living organisms, matter, energy and the physical world."
+    },
+    {
+      "id": "english",
+      "name": "English Literature",
+      "emoji": "📚",
+      "themeColor": "#EC4899",
+      "currentGrade": 90,
+      "targetGrade": 95,
+      "description": "Develop reading and writing skills by exploring stories, poetry, characters and literary techniques."
+    },
+    {
+      "id": "history",
+      "name": "World History",
+      "emoji": "🏛️",
+      "themeColor": "#F59E0B",
+      "currentGrade": 91,
+      "targetGrade": 96,
+      "description": "Study past civilizations, historical changes and the causes and consequences of major events."
+    },
+    {
+      "id": "ict",
+      "name": "ICT / Computer Science",
+      "emoji": "💻",
+      "themeColor": "#06B6D4",
+      "currentGrade": 94,
+      "targetGrade": 98,
+      "description": "Learn how computers work and use algorithms, programming and digital tools to solve problems."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_001",
+      "subjectId": "math",
+      "title": "Complete Linear Equations Worksheet",
+      "type": "Homework",
+      "dueDate": "2026-12-16",
+      "priority": "Medium",
+      "estimatedMinutes": 25,
+      "completed": true
+    },
+    {
+      "id": "task_002",
+      "subjectId": "math",
+      "title": "Fractions and Percentages Quiz",
+      "type": "Quiz",
+      "dueDate": "2026-12-19",
+      "priority": "High",
+      "estimatedMinutes": 30,
+      "completed": false
+    },
+    {
+      "id": "task_003",
+      "subjectId": "math",
+      "title": "Geometry End-of-Unit Exam",
+      "type": "Exam",
+      "dueDate": "2026-12-22",
+      "priority": "High",
+      "estimatedMinutes": 45,
+      "completed": false
+    },
+    {
+      "id": "task_004",
+      "subjectId": "science",
+      "title": "Label Plant and Animal Cells",
+      "type": "Homework",
+      "dueDate": "2026-12-16",
+      "priority": "Low",
+      "estimatedMinutes": 20,
+      "completed": true
+    },
+    {
+      "id": "task_005",
+      "subjectId": "science",
+      "title": "Forces and Energy Quiz",
+      "type": "Quiz",
+      "dueDate": "2026-12-20",
+      "priority": "High",
+      "estimatedMinutes": 25,
+      "completed": false
+    },
+    {
+      "id": "task_006",
+      "subjectId": "science",
+      "title": "Matter and Cells Revision Exam",
+      "type": "Exam",
+      "dueDate": "2026-12-24",
+      "priority": "Medium",
+      "estimatedMinutes": 40,
+      "completed": false
+    },
+    {
+      "id": "task_007",
+      "subjectId": "english",
+      "title": "Identify Figurative Language in a Poem",
+      "type": "Homework",
+      "dueDate": "2026-12-17",
+      "priority": "Medium",
+      "estimatedMinutes": 25,
+      "completed": true
+    },
+    {
+      "id": "task_008",
+      "subjectId": "english",
+      "title": "Story Elements Quiz",
+      "type": "Quiz",
+      "dueDate": "2026-12-19",
+      "priority": "High",
+      "estimatedMinutes": 20,
+      "completed": false
+    },
+    {
+      "id": "task_009",
+      "subjectId": "english",
+      "title": "Write a Character Analysis",
+      "type": "Homework",
+      "dueDate": "2026-12-23",
+      "priority": "Medium",
+      "estimatedMinutes": 35,
+      "completed": false
+    },
+    {
+      "id": "task_010",
+      "subjectId": "history",
+      "title": "Create an Ancient Civilizations Timeline",
+      "type": "Homework",
+      "dueDate": "2026-12-17",
+      "priority": "Medium",
+      "estimatedMinutes": 30,
+      "completed": true
+    },
+    {
+      "id": "task_011",
+      "subjectId": "history",
+      "title": "Industrial Revolution Quiz",
+      "type": "Quiz",
+      "dueDate": "2026-12-21",
+      "priority": "High",
+      "estimatedMinutes": 25,
+      "completed": false
+    },
+    {
+      "id": "task_012",
+      "subjectId": "history",
+      "title": "World History Term Exam",
+      "type": "Exam",
+      "dueDate": "2026-12-26",
+      "priority": "Medium",
+      "estimatedMinutes": 50,
+      "completed": false
+    },
+    {
+      "id": "task_013",
+      "subjectId": "ict",
+      "title": "Draw an Algorithm Flowchart",
+      "type": "Homework",
+      "dueDate": "2026-12-18",
+      "priority": "High",
+      "estimatedMinutes": 20,
+      "completed": false
+    },
+    {
+      "id": "task_014",
+      "subjectId": "ict",
+      "title": "Python Variables Quiz",
+      "type": "Quiz",
+      "dueDate": "2026-12-21",
+      "priority": "Medium",
+      "estimatedMinutes": 20,
+      "completed": false
+    },
+    {
+      "id": "task_015",
+      "subjectId": "ict",
+      "title": "Computer Systems Practical Exam",
+      "type": "Exam",
+      "dueDate": "2026-12-28",
+      "priority": "Low",
+      "estimatedMinutes": 45,
+      "completed": false
+    }
+  ],
+  "learningLibrary": {
+    "math": {
+      "notes": [
+        {
+          "id": "math_note_01",
+          "title": "Fractions and Percentages",
+          "content": "A fraction represents a part of a whole, and its denominator cannot be zero. To add fractions with different denominators, first rewrite them with a common denominator. A percentage means a number out of 100. For example, 3/4 is equal to 75%."
+        },
+        {
+          "id": "math_note_02",
+          "title": "Linear Equations",
+          "content": "A linear equation is an equation in which the variable has a highest power of one. Solve a simple equation by performing the same operation on both sides. For example, x + 7 = 12 gives x = 5 after subtracting 7 from both sides. Check your answer by substituting it into the original equation."
+        },
+        {
+          "id": "math_note_03",
+          "title": "Area and Perimeter",
+          "content": "Perimeter is the total distance around a two-dimensional shape. The perimeter of a rectangle is 2 times the sum of its length and width. Its area is length multiplied by width. Area uses square units, while perimeter uses length units."
+        },
+        {
+          "id": "math_note_04",
+          "title": "Mean, Median and Mode",
+          "content": "The mean is found by adding all values and dividing by the number of values. The median is the middle value after ordering the data, or the mean of the two middle values when there is an even number of values. The mode is the most frequently occurring value. A data set can have more than one mode."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "math_fc_01",
+          "front": "What does 25% mean?",
+          "back": "25 out of 100, which equals 1/4."
+        },
+        {
+          "id": "math_fc_02",
+          "front": "How do you solve x + 9 = 15?",
+          "back": "Subtract 9 from both sides to get x = 6."
+        },
+        {
+          "id": "math_fc_03",
+          "front": "What is the area formula for a triangle?",
+          "back": "Area = 1/2 × base × perpendicular height."
+        },
+        {
+          "id": "math_fc_04",
+          "front": "What is the sum of the interior angles of a triangle?",
+          "back": "180 degrees in ordinary plane geometry."
+        },
+        {
+          "id": "math_fc_05",
+          "front": "What is the median?",
+          "back": "The middle value in ordered data, or the mean of the two middle values for an even number of values."
+        },
+        {
+          "id": "math_fc_06",
+          "front": "What is 2/3 divided by 4/5?",
+          "back": "5/6, because dividing by 4/5 means multiplying by 5/4."
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "math_q01",
+          "difficulty": "normal",
+          "question": "What is 1/2 + 1/4?",
+          "options": ["2/6", "3/4", "1/4", "1"],
+          "correctIndex": 1,
+          "explanation": "Rewrite 1/2 as 2/4. Adding 2/4 and 1/4 gives 3/4."
+        },
+        {
+          "id": "math_q02",
+          "difficulty": "normal",
+          "question": "Solve x + 8 = 17.",
+          "options": ["8", "25", "9", "10"],
+          "correctIndex": 2,
+          "explanation": "Subtract 8 from both sides. Then x = 17 - 8 = 9."
+        },
+        {
+          "id": "math_q03",
+          "difficulty": "normal",
+          "question": "What is 30% of 200?",
+          "options": ["60", "30", "90", "70"],
+          "correctIndex": 0,
+          "explanation": "30% means 30/100. Multiplying 0.30 by 200 gives 60."
+        },
+        {
+          "id": "math_q04",
+          "difficulty": "normal",
+          "question": "A rectangle is 8 cm long and 3 cm wide. What is its perimeter?",
+          "options": ["24 cm", "11 cm", "16 cm", "22 cm"],
+          "correctIndex": 3,
+          "explanation": "The perimeter is 2 × (8 + 3) = 22 cm."
+        },
+        {
+          "id": "math_q05",
+          "difficulty": "normal",
+          "question": "What is the mean of 2, 4, 6 and 8?",
+          "options": ["4", "5", "6", "8"],
+          "correctIndex": 1,
+          "explanation": "The sum is 20. Divide by the four values to get 5."
+        },
+        {
+          "id": "math_q06",
+          "difficulty": "hard",
+          "question": "Two numbers add to 45. The smaller is two-thirds of the larger. What is the smaller number?",
+          "options": ["15", "27", "18", "20"],
+          "correctIndex": 2,
+          "explanation": "The numbers have a ratio of 2:3. Five equal parts total 45, so each part is 9. The smaller number is 2 × 9 = 18."
+        },
+        {
+          "id": "math_q07",
+          "difficulty": "hard",
+          "question": "Solve 3(x - 2) = 2x + 5.",
+          "options": ["11", "7", "9", "13"],
+          "correctIndex": 0,
+          "explanation": "Expand the brackets to get 3x - 6 = 2x + 5. Subtract 2x and add 6 to get x = 11."
+        },
+        {
+          "id": "math_q08",
+          "difficulty": "hard",
+          "question": "A bag costs 80 units. Its price increases by 25% and then decreases by 20% of the new price. What is the final price?",
+          "options": ["76 units", "84 units", "100 units", "80 units"],
+          "correctIndex": 3,
+          "explanation": "A 25% increase changes 80 to 100. A 20% decrease from 100 subtracts 20, leaving 80."
+        }
+      ]
+    },
+    "science": {
+      "notes": [
+        {
+          "id": "science_note_01",
+          "title": "Plant and Animal Cells",
+          "content": "Cells are the basic units of living organisms. Plant and animal cells usually contain a cell membrane, cytoplasm and a nucleus. Plant cells also have a cell wall and usually a large central vacuole, while photosynthetic plant cells contain chloroplasts. Chloroplasts contain chlorophyll, which helps absorb light for photosynthesis."
+        },
+        {
+          "id": "science_note_02",
+          "title": "States of Matter",
+          "content": "Solids have a fixed shape and volume, while liquids have a fixed volume but take the shape of their container. Gases expand to fill their available space. In the particle model, particles move in all three states, although their arrangements and freedom of movement differ. Melting is the change from solid to liquid, and condensation is the change from gas to liquid."
+        },
+        {
+          "id": "science_note_03",
+          "title": "Forces and Motion",
+          "content": "A force is a push or pull that can change an object's motion or shape. Balanced forces have a resultant force of zero, so they do not change an object's velocity. Friction acts against relative motion or the tendency for relative motion between surfaces. Force is measured in newtons."
+        },
+        {
+          "id": "science_note_04",
+          "title": "Energy Transfers",
+          "content": "Energy can be stored in different ways, including chemical, kinetic and gravitational potential stores. Energy can be transferred between stores through processes such as heating and mechanical work. Energy cannot be created or destroyed, but it can be transferred or transformed. A falling object generally loses gravitational potential energy and gains kinetic energy."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "science_fc_01",
+          "front": "What is the role of the nucleus in a typical plant or animal cell?",
+          "back": "It contains most of the cell's DNA and helps regulate cell activities."
+        },
+        {
+          "id": "science_fc_02",
+          "front": "What is photosynthesis?",
+          "back": "The process by which plants use light energy to make sugars from carbon dioxide and water, releasing oxygen."
+        },
+        {
+          "id": "science_fc_03",
+          "front": "What is evaporation?",
+          "back": "The change of liquid into gas at the liquid's surface."
+        },
+        {
+          "id": "science_fc_04",
+          "front": "What is the SI unit of force?",
+          "back": "The newton, written as N."
+        },
+        {
+          "id": "science_fc_05",
+          "front": "What is friction?",
+          "back": "A force that opposes relative motion or attempted relative motion between surfaces."
+        },
+        {
+          "id": "science_fc_06",
+          "front": "What kind of energy does a moving object have?",
+          "back": "Kinetic energy."
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "science_q01",
+          "difficulty": "normal",
+          "question": "Which structure is present in plant cells but absent from animal cells?",
+          "options": ["Cell membrane", "Cytoplasm", "Cell wall", "Nucleus"],
+          "correctIndex": 2,
+          "explanation": "Plant cells have a cell wall that provides support. Animal cells do not have cell walls."
+        },
+        {
+          "id": "science_q02",
+          "difficulty": "normal",
+          "question": "What is the change from a liquid to a solid called?",
+          "options": ["Freezing", "Melting", "Condensation", "Evaporation"],
+          "correctIndex": 0,
+          "explanation": "Freezing occurs when a liquid changes into a solid."
+        },
+        {
+          "id": "science_q03",
+          "difficulty": "normal",
+          "question": "Which gas is released during photosynthesis?",
+          "options": ["Nitrogen", "Carbon dioxide", "Hydrogen", "Oxygen"],
+          "correctIndex": 3,
+          "explanation": "During photosynthesis, plants release oxygen as they use light energy to make sugars."
+        },
+        {
+          "id": "science_q04",
+          "difficulty": "normal",
+          "question": "What is the unit used to measure force?",
+          "options": ["Joule", "Newton", "Watt", "Metre"],
+          "correctIndex": 1,
+          "explanation": "Force is measured in newtons. Joules measure energy and watts measure power."
+        },
+        {
+          "id": "science_q05",
+          "difficulty": "normal",
+          "question": "Which state of matter has a fixed volume but no fixed shape?",
+          "options": ["Solid", "Gas", "Liquid", "None of these"],
+          "correctIndex": 2,
+          "explanation": "A liquid keeps approximately the same volume while taking the shape of its container."
+        },
+        {
+          "id": "science_q06",
+          "difficulty": "hard",
+          "question": "A box is pulled with 12 N to the right and 7 N to the left. What is the resultant force?",
+          "options": ["19 N right", "5 N left", "5 N right", "19 N left"],
+          "correctIndex": 2,
+          "explanation": "The forces act in opposite directions, so subtract 7 from 12. The resultant is 5 N to the right."
+        },
+        {
+          "id": "science_q07",
+          "difficulty": "hard",
+          "question": "A ball falls toward the ground. Ignoring air resistance, which energy changes occur?",
+          "options": [
+            "Kinetic energy decreases and gravitational potential energy increases",
+            "Gravitational potential energy decreases and kinetic energy increases",
+            "Both energy stores increase",
+            "Both energy stores decrease"
+          ],
+          "correctIndex": 1,
+          "explanation": "As the ball falls, its height decreases and its speed increases. Energy transfers from its gravitational potential store to its kinetic store."
+        },
+        {
+          "id": "science_q08",
+          "difficulty": "hard",
+          "question": "A stationary book rests on a flat table. Which statement about the vertical forces on the book is correct?",
+          "options": [
+            "Gravity acts upward and the table pushes downward",
+            "There are no forces acting on the book",
+            "Gravity is stronger than the table's upward force",
+            "The table's upward force balances the book's weight"
+          ],
+          "correctIndex": 3,
+          "explanation": "The book's weight acts downward and the table exerts an upward support force. These forces balance while the book remains at rest."
+        }
+      ]
+    },
+    "english": {
+      "notes": [
+        {
+          "id": "english_note_01",
+          "title": "Figurative Language",
+          "content": "Figurative language creates effects beyond the literal meaning of words. A simile compares two things using words such as like or as. A metaphor describes one thing as another to suggest a connection. Personification gives human qualities to nonhuman things."
+        },
+        {
+          "id": "english_note_02",
+          "title": "Elements of a Story",
+          "content": "The setting is the time and place in which a story happens. Characters are the people, animals or other figures who take part in the story. The plot is the sequence of events, while conflict is a struggle or problem that drives those events. A theme is an underlying idea explored through the story."
+        },
+        {
+          "id": "english_note_03",
+          "title": "Character Analysis",
+          "content": "Character analysis examines how a character thinks, acts and changes. Writers reveal character through dialogue, actions, thoughts and descriptions. Support your interpretation with a specific detail from the text. Explain how that detail supports the character trait you identify."
+        },
+        {
+          "id": "english_note_04",
+          "title": "Poetry and Sound",
+          "content": "A line is a row of words in a poem, while a stanza is a group of lines. Alliteration repeats initial consonant sounds in nearby words. Rhyme occurs when words have matching or similar sounds, often at the ends of lines. Poets can use sound patterns to create rhythm and emphasis."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "english_fc_01",
+          "front": "What is a simile?",
+          "back": "A comparison that commonly uses like or as."
+        },
+        {
+          "id": "english_fc_02",
+          "front": "What is a metaphor?",
+          "back": "A figurative comparison that describes one thing as another."
+        },
+        {
+          "id": "english_fc_03",
+          "front": "What is the setting?",
+          "back": "The time and place of a story."
+        },
+        {
+          "id": "english_fc_04",
+          "front": "What is personification?",
+          "back": "Giving human qualities to nonhuman things."
+        },
+        {
+          "id": "english_fc_05",
+          "front": "What is a theme?",
+          "back": "An underlying idea or message explored by a literary work."
+        },
+        {
+          "id": "english_fc_06",
+          "front": "What is alliteration?",
+          "back": "The repetition of initial consonant sounds in nearby words."
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "english_q01",
+          "difficulty": "normal",
+          "question": "Which sentence contains a simile?",
+          "options": [
+            "The moon was a silver coin.",
+            "The leaves danced.",
+            "The lake was as smooth as glass.",
+            "The rain fell all night."
+          ],
+          "correctIndex": 2,
+          "explanation": "The sentence compares the lake's smoothness to glass using as."
+        },
+        {
+          "id": "english_q02",
+          "difficulty": "normal",
+          "question": "Which sentence uses a metaphor?",
+          "options": [
+            "The classroom was a noisy jungle.",
+            "The classroom was like a noisy jungle.",
+            "The classroom had twelve chairs.",
+            "The classroom door was open."
+          ],
+          "correctIndex": 0,
+          "explanation": "Calling the classroom a jungle makes a direct figurative comparison."
+        },
+        {
+          "id": "english_q03",
+          "difficulty": "normal",
+          "question": "What does a story's setting describe?",
+          "options": [
+            "Only the main character",
+            "The time and place",
+            "The author's argument",
+            "The final sentence"
+          ],
+          "correctIndex": 1,
+          "explanation": "The setting establishes when and where the story takes place."
+        },
+        {
+          "id": "english_q04",
+          "difficulty": "normal",
+          "question": "Which phrase most clearly uses alliteration?",
+          "options": [
+            "The cold winter",
+            "Bright and dark",
+            "A quiet room",
+            "Silver snakes slide"
+          ],
+          "correctIndex": 3,
+          "explanation": "Silver, snakes and slide repeat the initial s sound."
+        },
+        {
+          "id": "english_q05",
+          "difficulty": "normal",
+          "question": "Which sentence contains personification?",
+          "options": [
+            "The wind whispered through the trees.",
+            "The wind was cold.",
+            "The wind moved the leaves.",
+            "The wind blew from the north."
+          ],
+          "correctIndex": 0,
+          "explanation": "Whispering is a human action attributed to the wind."
+        },
+        {
+          "id": "english_q06",
+          "difficulty": "hard",
+          "question": "A character says they are calm but repeatedly checks the clock and taps their foot. What is the best-supported interpretation?",
+          "options": [
+            "The character has forgotten the time",
+            "The character may be hiding nervousness",
+            "The character dislikes clocks",
+            "The character is definitely asleep"
+          ],
+          "correctIndex": 1,
+          "explanation": "The character's actions suggest nervousness despite their words. The interpretation is supported by the contrast between dialogue and behavior."
+        },
+        {
+          "id": "english_q07",
+          "difficulty": "hard",
+          "question": "In a story, two rivals repeatedly help each other during a difficult journey. Which theme is best supported by this detail?",
+          "options": [
+            "Wealth guarantees success",
+            "Travel is always dangerous",
+            "Cooperation can overcome rivalry",
+            "Time cannot be measured"
+          ],
+          "correctIndex": 2,
+          "explanation": "The rivals' mutual help supports the idea that cooperation can overcome their differences."
+        },
+        {
+          "id": "english_q08",
+          "difficulty": "hard",
+          "question": "In the line 'The city swallowed the last train,' what is the main effect of the personification?",
+          "options": [
+            "It proves the city is alive",
+            "It provides the exact train schedule",
+            "It explains how a train engine works",
+            "It makes the city seem powerful and consuming"
+          ],
+          "correctIndex": 3,
+          "explanation": "The verb swallowed gives the city a living action and suggests that the train disappears into a large, powerful setting."
+        }
+      ]
+    },
+    "history": {
+      "notes": [
+        {
+          "id": "history_note_01",
+          "title": "Primary and Secondary Sources",
+          "content": "A primary source comes from the time or people being studied, such as a diary written during an event. A secondary source interprets or discusses primary sources, such as a modern history textbook about that event. Historians examine sources for context, purpose and reliability. Comparing several sources can help reveal gaps or disagreements."
+        },
+        {
+          "id": "history_note_02",
+          "title": "Ancient Civilizations",
+          "content": "Many early civilizations developed near rivers that provided water and supported farming and transport. Ancient Mesopotamian societies developed between and around the Tigris and Euphrates rivers. Ancient Egyptian civilization developed along the Nile. These societies developed systems of government, trade and writing."
+        },
+        {
+          "id": "history_note_03",
+          "title": "The Renaissance",
+          "content": "The Renaissance began in Italian cities and spread to other parts of Europe. It involved renewed interest in ancient Greek and Roman learning alongside new developments in art and scholarship. Humanism emphasized the study of language, literature and ideas about human life. Printing helped spread written ideas more widely in Europe during the fifteenth century."
+        },
+        {
+          "id": "history_note_04",
+          "title": "The Industrial Revolution",
+          "content": "The Industrial Revolution began in Britain in the eighteenth century and later spread to other regions. Machines and factories changed how many goods were produced. Steam power became increasingly important in industry and transport. Industrialization contributed to urban growth and major changes in working and living conditions."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "history_fc_01",
+          "front": "What is a primary historical source?",
+          "back": "Evidence from the period or people being studied, such as a contemporary letter."
+        },
+        {
+          "id": "history_fc_02",
+          "front": "Which two rivers are associated with ancient Mesopotamia?",
+          "back": "The Tigris and Euphrates."
+        },
+        {
+          "id": "history_fc_03",
+          "front": "Which river was central to ancient Egyptian civilization?",
+          "back": "The Nile."
+        },
+        {
+          "id": "history_fc_04",
+          "front": "Where did the European Renaissance begin?",
+          "back": "In Italian cities."
+        },
+        {
+          "id": "history_fc_05",
+          "front": "What is industrialization?",
+          "back": "The process of developing industry and increasing the use of machinery and factories in production."
+        },
+        {
+          "id": "history_fc_06",
+          "front": "What is a historical timeline?",
+          "back": "An arrangement of events in chronological order."
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "history_q01",
+          "difficulty": "normal",
+          "question": "Which item is most clearly a primary source for studying a historical battle?",
+          "options": [
+            "A modern textbook chapter",
+            "A diary written by a participant during the battle",
+            "A recent documentary",
+            "A modern encyclopedia entry"
+          ],
+          "correctIndex": 1,
+          "explanation": "A participant's diary from the time provides direct evidence, although its perspective still needs evaluation."
+        },
+        {
+          "id": "history_q02",
+          "difficulty": "normal",
+          "question": "Which river was central to ancient Egypt?",
+          "options": ["Amazon", "Indus", "Nile", "Danube"],
+          "correctIndex": 2,
+          "explanation": "The Nile provided water and fertile floodplain soils that supported ancient Egyptian society."
+        },
+        {
+          "id": "history_q03",
+          "difficulty": "normal",
+          "question": "Where did the European Renaissance begin?",
+          "options": ["Italian cities", "Australia", "Japan", "Canada"],
+          "correctIndex": 0,
+          "explanation": "The Renaissance began in Italian cities before spreading across Europe."
+        },
+        {
+          "id": "history_q04",
+          "difficulty": "normal",
+          "question": "In which country did the Industrial Revolution begin?",
+          "options": ["France", "Egypt", "China", "Britain"],
+          "correctIndex": 3,
+          "explanation": "The Industrial Revolution began in Britain during the eighteenth century."
+        },
+        {
+          "id": "history_q05",
+          "difficulty": "normal",
+          "question": "What does chronological order mean?",
+          "options": [
+            "Ordering events by their dates",
+            "Ordering events by their popularity",
+            "Ordering events by country size",
+            "Ordering events alphabetically"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chronological order arranges events by when they happened."
+        },
+        {
+          "id": "history_q06",
+          "difficulty": "hard",
+          "question": "Two eyewitness accounts of the same event disagree. What should a historian do first?",
+          "options": [
+            "Assume the longer account is correct",
+            "Ignore both accounts completely",
+            "Compare their contexts and look for additional evidence",
+            "Choose the account with more dramatic language"
+          ],
+          "correctIndex": 2,
+          "explanation": "Comparing context and additional evidence helps historians evaluate differences in perspective and reliability."
+        },
+        {
+          "id": "history_q07",
+          "difficulty": "hard",
+          "question": "Why did rivers often support the growth of early agricultural settlements?",
+          "options": [
+            "They provided water and often fertile land for farming",
+            "They prevented all floods",
+            "They removed the need for farming",
+            "They guaranteed that settlements would never face conflict"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rivers supplied water and often deposited fertile soil. They also supported transport and trade, although flooding could create risks."
+        },
+        {
+          "id": "history_q08",
+          "difficulty": "hard",
+          "question": "A factory town grows rapidly after new machinery increases production. Which consequence is most directly connected to this change?",
+          "options": [
+            "All workers immediately become wealthy",
+            "Demand for workers and urban housing may increase",
+            "Agriculture disappears everywhere",
+            "All transport becomes unnecessary"
+          ],
+          "correctIndex": 1,
+          "explanation": "Expanding factories can attract workers to towns, increasing demand for housing and services. Other outcomes depend on local conditions."
+        }
+      ]
+    },
+    "ict": {
+      "notes": [
+        {
+          "id": "ict_note_01",
+          "title": "Hardware and Software",
+          "content": "Hardware means the physical parts of a computer, such as the keyboard, processor and screen. Software consists of programs and instructions that a computer runs. An operating system manages hardware resources and provides services for applications. A web browser is an example of application software."
+        },
+        {
+          "id": "ict_note_02",
+          "title": "Algorithms and Flowcharts",
+          "content": "An algorithm is a sequence of steps for solving a problem or completing a task. A flowchart represents the steps using shapes and arrows. A rectangle commonly represents a process, while a diamond represents a decision. A decision can create different paths depending on whether a condition is true or false."
+        },
+        {
+          "id": "ict_note_03",
+          "title": "Python Variables and Data Types",
+          "content": "A Python variable is a name that refers to a value. An integer is a whole number, while a float represents a floating-point number. A string is text enclosed in quotation marks in source code. For example, score = 12 assigns the integer 12 to the name score."
+        },
+        {
+          "id": "ict_note_04",
+          "title": "Conditions and Loops",
+          "content": "A condition is an expression that can evaluate to true or false. Python uses if to run a block of code when its condition is true. A for loop can repeat actions for each item in a sequence. A while loop repeats its block while its condition remains true."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "ict_fc_01",
+          "front": "What is hardware?",
+          "back": "The physical components of a computer."
+        },
+        {
+          "id": "ict_fc_02",
+          "front": "What is an operating system?",
+          "back": "System software that manages computer resources and provides services for applications."
+        },
+        {
+          "id": "ict_fc_03",
+          "front": "What does a flowchart diamond represent?",
+          "back": "A decision or condition."
+        },
+        {
+          "id": "ict_fc_04",
+          "front": "What is a string in Python?",
+          "back": "A sequence of characters representing text, such as 'Hello'."
+        },
+        {
+          "id": "ict_fc_05",
+          "front": "What does == mean in Python?",
+          "back": "It compares two values for equality."
+        },
+        {
+          "id": "ict_fc_06",
+          "front": "What is a loop?",
+          "back": "A programming structure that repeats a block of instructions."
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "ict_q01",
+          "difficulty": "normal",
+          "question": "Which item is hardware?",
+          "options": ["Web browser", "Operating system", "Keyboard", "Text editor"],
+          "correctIndex": 2,
+          "explanation": "A keyboard is a physical device. The other choices are software."
+        },
+        {
+          "id": "ict_q02",
+          "difficulty": "normal",
+          "question": "Which flowchart shape usually represents a decision?",
+          "options": ["Rectangle", "Diamond", "Oval", "Arrow"],
+          "correctIndex": 1,
+          "explanation": "A diamond represents a decision, often with branches for yes and no."
+        },
+        {
+          "id": "ict_q03",
+          "difficulty": "normal",
+          "question": "What type of value is 42 in Python?",
+          "options": ["String", "Boolean", "Float", "Integer"],
+          "correctIndex": 3,
+          "explanation": "The literal 42 is an integer because it is a whole number without a decimal point."
+        },
+        {
+          "id": "ict_q04",
+          "difficulty": "normal",
+          "question": "Which Python keyword begins a conditional statement?",
+          "options": ["if", "print", "range", "input"],
+          "correctIndex": 0,
+          "explanation": "The if keyword begins a conditional branch."
+        },
+        {
+          "id": "ict_q05",
+          "difficulty": "normal",
+          "question": "What does this Python code print?\nprint(3 + 4)",
+          "options": ["34", "3 + 4", "7", "12"],
+          "correctIndex": 2,
+          "explanation": "Python evaluates the addition first and prints the integer 7."
+        },
+        {
+          "id": "ict_q06",
+          "difficulty": "hard",
+          "question": "What does this Python code print?\nx = 3\nfor i in range(4):\n    x = x + 2\nprint(x)",
+          "options": ["9", "11", "13", "8"],
+          "correctIndex": 1,
+          "explanation": "The loop runs four times. Starting at 3 and adding 2 four times gives 11."
+        },
+        {
+          "id": "ict_q07",
+          "difficulty": "hard",
+          "question": "What does this Python code print?\na = 5\nb = 2\nif a > b:\n    print(a - b)\nelse:\n    print(b - a)",
+          "options": ["-3", "7", "2", "3"],
+          "correctIndex": 3,
+          "explanation": "The condition 5 > 2 is true, so the first branch prints 5 - 2, which is 3."
+        },
+        {
+          "id": "ict_q08",
+          "difficulty": "hard",
+          "question": "What does this Python code print?\ncount = 0\nfor n in range(1, 6):\n    if n % 2 == 0:\n        count = count + 1\nprint(count)",
+          "options": ["2", "3", "5", "6"],
+          "correctIndex": 0,
+          "explanation": "The numbers from 1 through 5 are checked. Only 2 and 4 have a remainder of zero when divided by 2, so count becomes 2."
+        }
+      ]
+    }
+  },
+  "studyTips": [
+    "Choose one clear goal before starting a study session.",
+    "Break a large assignment into smaller steps.",
+    "Put away unnecessary notifications while studying.",
+    "Try recalling the main ideas before checking your notes.",
+    "Review flashcards on different days to practise remembering.",
+    "Take a short break when you need to reset your focus.",
+    "Start with an important task that has a close deadline.",
+    "Explain a difficult idea in your own words.",
+    "Practise a few questions and review your mistakes.",
+    "Keep your notes organized by subject and topic.",
+    "Ask a teacher or classmate when a concept is unclear.",
+    "Check your upcoming deadlines before planning tomorrow."
+  ]
+}
